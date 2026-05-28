@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DouConta — Termos de Uso e Política de Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --azul-escuro: #0a1f3d;
+    --azul-medio: #142d52;
+    --azul-claro: #1e4378;
+    --branco: #ffffff;
+    --texto: #1a2540;
+    --texto-suave: #4a5568;
+    --borda: #e2e8f0;
+    --destaque: #c9a96e;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--azul-escuro);
+    background-image:
+      radial-gradient(ellipse at top left, rgba(30, 67, 120, 0.4) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(20, 45, 82, 0.6) 0%, transparent 50%);
+    background-attachment: fixed;
+    color: var(--texto);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .cabecalho {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+    color: var(--branco);
+  }
+
+  .cabecalho .marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .cabecalho .marca-icone {
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--destaque);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--destaque);
+  }
+
+  .cabecalho h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 4vw, 42px);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+
+  .cabecalho .subtitulo {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .cabecalho .linha {
+    width: 60px;
+    height: 1px;
+    background: var(--destaque);
+    margin: 24px auto;
+  }
+
+  .navegacao {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nav-btn {
+    background: transparent;
+    color: var(--branco);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+  }
+
+  .nav-btn:hover {
+    border-color: var(--destaque);
+    color: var(--destaque);
+  }
+
+  .nav-btn.ativo {
+    background: var(--branco);
+    color: var(--azul-escuro);
+    border-color: var(--branco);
+  }
+
+  .documento {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--branco);
+    padding: 60px 70px;
+    border-radius: 6px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+    display: none;
+  }
+
+  .documento.ativo {
+    display: block;
+    animation: fadeIn 0.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .doc-titulo {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 32px;
+    color: var(--azul-escuro);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+
+  .doc-meta {
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--borda);
+    line-height: 1.8;
+  }
+
+  .doc-meta strong { color: var(--azul-escuro); font-weight: 600; }
+
+  .documento h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: var(--azul-escuro);
+    margin-top: 36px;
+    margin-bottom: 14px;
+    padding-top: 8px;
+  }
+
+  .documento h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--azul-medio);
+    margin-top: 22px;
+    margin-bottom: 10px;
+  }
+
+  .documento p {
+    font-size: 14.5px;
+    color: var(--texto);
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+
+  .documento ul, .documento ol {
+    margin: 12px 0 16px 22px;
+  }
+
+  .documento li {
+    font-size: 14.5px;
+    color: var(--texto);
+    margin-bottom: 6px;
+    text-align: justify;
+  }
+
+  .documento .fim {
+    margin-top: 50px;
+    padding-top: 24px;
+    border-top: 1px solid var(--borda);
+    text-align: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--texto-suave);
+    font-size: 14px;
+  }
+
+  .rodape {
+    max-width: 900px;
+    margin: 40px auto 0;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .voltar-topo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--branco);
+    color: var(--azul-escuro);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+    font-family: 'Fraunces', serif;
+  }
+
+  .voltar-topo.visivel {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .voltar-topo:hover { transform: translateY(-3px); }
+
+  @media (max-width: 700px) {
+    body { padding: 20px 12px; }
+    .documento { padding: 32px 24px; }
+    .doc-titulo { font-size: 24px; }
+    .nav-btn { padding: 10px 18px; font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cabecalho">
+  <div class="marca">
+    <div class="marca-icone">D</div>
+  </div>
+  <div class="subtitulo">DouConta</div>
+  <div class="linha"></div>
+  <h1>Documentos Legais</h1>
+  <p style="color: rgba(255,255,255,0.5); font-size: 14px; margin-top: 12px;">Termos de Uso e Política de Privacidade</p>
+</header>
+
+<nav class="navegacao">
+  <button class="nav-btn ativo" data-doc="termos">Termos de Uso</button>
+  <button class="nav-btn" data-doc="privacidade">Política de Privacidade</button>
+</nav>
+
+<!-- TERMOS DE USO -->
+<article class="documento ativo" id="termos">
+  <h1 class="doc-titulo">Termos de Uso</h1>
+  <div class="doc-meta">
+    <strong>Versão:</strong> 1.2 &nbsp;·&nbsp; <strong>Última atualização:</strong> 03/05/2026<br>
+    <strong>Aplicativo:</strong> DouConta &nbsp;·&nbsp; <strong>Site:</strong> www.douconta.com.br<br>
+    <strong>Contato oficial:</strong> contato@douconta.com.br
+  </div>
+
+  <h2>1. Aceitação dos Termos</h2>
+  <p>Ao baixar, instalar, acessar, cadastrar-se ou utilizar o DouConta, o usuário declara que leu, compreendeu e concorda com estes Termos de Uso.</p>
+  <p>A aceitação deverá ocorrer por manifestação ativa do usuário em campo próprio do aplicativo, como checkbox ou botão de aceite. Sem essa aceitação, o cadastro poderá não ser concluído.</p>
+  <p>Caso o usuário não concorde com qualquer regra deste documento, deverá interromper imediatamente o uso do aplicativo.</p>
+  <p>O uso do DouConta é permitido apenas para pessoas maiores de dezoito anos e legalmente capazes. Ao utilizar o aplicativo, o usuário declara possuir capacidade civil plena.</p>
+
+  <h2>2. Definições</h2>
+  <p>Para fins destes Termos:</p>
+  <p><strong>DouConta:</strong> plataforma digital que aproxima clientes e profissionais/prestadores de serviços, permitindo a criação de perfis, divulgação de serviços e contato direto entre as partes.</p>
+  <p><strong>Cliente:</strong> usuário que utiliza o aplicativo para procurar, visualizar, comparar ou entrar em contato com profissionais.</p>
+  <p><strong>Profissional:</strong> usuário pessoa física ou jurídica que cadastra perfil para divulgar seus serviços no aplicativo.</p>
+  <p><strong>Usuário:</strong> qualquer pessoa que acesse ou utilize o DouConta, seja como cliente, profissional ou visitante.</p>
+  <p><strong>Serviços de profissionais:</strong> atividades anunciadas pelos profissionais cadastrados, incluindo serviços presenciais ou online, conforme categorias disponíveis no aplicativo.</p>
+  <p><strong>Contato externo:</strong> comunicação realizada fora do aplicativo, como WhatsApp, ligação telefônica, e-mail, redes sociais, mensagens ou qualquer outro canal indicado pelo profissional.</p>
+  <p><strong>Plano gratuito:</strong> período ou modalidade sem cobrança, com condições informadas no aplicativo.</p>
+  <p><strong>Plano pago:</strong> assinatura mensal ou outro plano pago contratado pelo profissional para manter ou ampliar a exibição de seu perfil e acesso às funcionalidades disponíveis.</p>
+
+  <h2>3. Objeto do DouConta</h2>
+  <p>O DouConta é uma plataforma de tecnologia criada para facilitar a aproximação entre clientes e profissionais.</p>
+  <p>O DouConta permite que clientes encontrem profissionais de diferentes áreas, visualizem perfis, confiram descrições de serviços e entrem em contato diretamente com profissionais de seu interesse.</p>
+  <p>O DouConta funciona como vitrine digital, ferramenta de divulgação e facilitador de contato. O DouConta não é o prestador dos serviços anunciados pelos profissionais.</p>
+  <p>O DouConta:</p>
+  <ul>
+    <li>não executa serviços profissionais;</li>
+    <li>não emprega profissionais;</li>
+    <li>não representa clientes ou profissionais;</li>
+    <li>não garante resultado, renda, orçamento aprovado ou contratação;</li>
+    <li>não define preços dos serviços prestados pelos profissionais;</li>
+    <li>não fiscaliza a execução dos serviços;</li>
+    <li>não intermedeia pagamentos entre cliente e profissional no modelo atual;</li>
+    <li>não participa de negociações realizadas fora do aplicativo;</li>
+    <li>não certifica, valida ou garante a capacidade técnica dos profissionais, salvo quando houver selo ou informação expressa nesse sentido.</li>
+  </ul>
+
+  <h2>4. Natureza da Plataforma e Ausência de Vínculo</h2>
+  <p>O usuário compreende que o DouConta funciona como plataforma de aproximação entre partes independentes.</p>
+  <p>O profissional cadastrado atua por conta própria, com autonomia, sem qualquer vínculo trabalhista, societário, empregatício, de representação, mandato, franquia, agência, parceria formal ou subordinação com o DouConta.</p>
+  <p>Cliente e profissional são os únicos responsáveis pelas tratativas, negociações, valores, condições, prazos, execução, qualidade, segurança, garantias, cancelamentos, reembolsos e eventuais problemas relacionados ao serviço contratado entre eles.</p>
+
+  <h2>5. Cadastro de Usuários</h2>
+  <p>Para utilizar determinadas funções do aplicativo, o usuário deverá fornecer dados como nome, e-mail, telefone, cidade, estado, senha e tipo de perfil.</p>
+  <p>Conforme o tipo de perfil, poderão ser solicitadas outras informações, como foto, profissão, categoria, descrição dos serviços, portfólio, região de atendimento, links, redes sociais e canais de contato.</p>
+  <p>O usuário declara que todas as informações fornecidas são verdadeiras, completas, atualizadas e de sua titularidade.</p>
+  <p>O usuário compromete-se a manter seus dados atualizados. O DouConta poderá solicitar correções, complementações ou confirmação de informações quando necessário.</p>
+  <p>A conta é pessoal e intransferível. O usuário é responsável por manter a confidencialidade de suas credenciais de acesso e por todos os atos praticados em sua conta.</p>
+  <p>O DouConta poderá suspender, limitar ou remover contas com dados falsos, incompletos, enganosos, ofensivos, incompatíveis com a proposta da plataforma ou que violem estes Termos.</p>
+
+  <h2>6. Cadastro de Profissionais</h2>
+  <p>Ao se cadastrar como profissional, o usuário declara que:</p>
+  <ul>
+    <li>possui capacidade técnica, experiência e, quando exigido, autorização legal para prestar os serviços anunciados;</li>
+    <li>é responsável pelas informações, imagens, descrições, preços, disponibilidade, portfólio e canais de contato publicados;</li>
+    <li>não publicará informações falsas, enganosas, abusivas ou capazes de induzir clientes ao erro;</li>
+    <li>não utilizará o aplicativo para fins ilícitos, fraudulentos, abusivos ou contrários à boa-fé;</li>
+    <li>possui direitos ou autorizações para utilizar imagens, textos, marcas, nomes, portfólios e materiais publicados;</li>
+    <li>responderá diretamente por danos, prejuízos, falhas, atrasos, acidentes, vícios, má execução, descumprimentos ou conflitos decorrentes dos serviços que oferecer;</li>
+    <li>manterá comportamento respeitoso e profissional com clientes e demais usuários.</li>
+  </ul>
+  <p>O profissional deverá cadastrar-se apenas na profissão, categoria ou área de atuação que efetivamente presta, executa ou está apto a oferecer aos clientes.</p>
+  <p>É proibido cadastrar profissão, categoria ou serviço diferente daquele realmente exercido pelo profissional com a finalidade de aparecer no aplicativo, contornar a ausência temporária de determinada profissão na plataforma, obter visibilidade indevida ou oferecer serviço diverso daquele informado no cadastro.</p>
+  <p>Caso a profissão, categoria ou serviço desejado ainda não esteja disponível no DouConta, o profissional deverá aguardar eventual inclusão futura, solicitar a análise da categoria pelo canal de suporte ou escolher apenas uma opção compatível com sua atuação real.</p>
+  <p>O cadastro de profissão incorreta, incompatível ou enganosa prejudica a organização da plataforma, compromete a experiência dos clientes, afeta a confiabilidade dos resultados de busca e pode induzir usuários ao erro.</p>
+  <p>O DouConta poderá solicitar correção, ocultar o perfil, limitar funcionalidades, suspender, desativar ou excluir a conta do profissional que cadastrar profissão, categoria ou serviço incompatível com sua atuação real, especialmente quando houver indícios de tentativa de burlar as regras da plataforma ou de oferecer serviços diferentes daqueles anunciados no perfil.</p>
+  <p>O DouConta poderá recusar, suspender, limitar ou remover perfis profissionais que descumpram estes Termos, apresentem conduta incompatível com a proposta da plataforma ou representem risco aos usuários.</p>
+
+  <h2>7. Dados Públicos do Perfil Profissional</h2>
+  <p>Ao cadastrar perfil profissional, o usuário compreende e autoriza que determinadas informações sejam exibidas dentro do DouConta, incluindo nome, foto, profissão, categoria, descrição, cidade, região de atendimento, portfólio, telefone/WhatsApp profissional, links e demais dados informados voluntariamente.</p>
+  <p>O profissional deve cadastrar apenas informações que deseja tornar visíveis aos clientes.</p>
+  <p>Ao informar telefone, WhatsApp, redes sociais ou outros canais de contato, o profissional autoriza que esses dados sejam exibidos no aplicativo para que clientes interessados possam entrar em contato diretamente.</p>
+  <p>Essa autorização poderá ser revogada mediante remoção dos dados pelo próprio profissional, quando tecnicamente disponível, ou por solicitação ao canal contato@douconta.com.br.</p>
+
+  <h2>8. Contato via WhatsApp e Outros Meios Externos</h2>
+  <p>No modelo atual, o contato entre cliente e profissional poderá ocorrer por WhatsApp, telefone, e-mail, redes sociais ou outros canais externos indicados pelo profissional.</p>
+  <p>Ao clicar em botão de contato, o usuário compreende que poderá ser direcionado para ambiente externo, fora do controle direto do DouConta.</p>
+  <p>O DouConta não se responsabiliza por mensagens, promessas, valores, imagens, áudios, documentos, comprovantes, links, acordos, golpes, cobranças, pagamentos ou qualquer comunicação realizada fora do aplicativo.</p>
+  <p>O usuário deve agir com cautela ao compartilhar endereço, documentos, comprovantes, dados pessoais, dados bancários, códigos, senhas ou qualquer informação sensível fora do ambiente do aplicativo.</p>
+
+  <h2>9. Responsabilidade pelos Serviços Contratados</h2>
+  <p>O DouConta não é responsável por:</p>
+  <ul>
+    <li>qualidade dos serviços prestados pelos profissionais;</li>
+    <li>comparecimento, ausência, atraso, cancelamento ou remarcação;</li>
+    <li>valores cobrados pelos profissionais;</li>
+    <li>formas de pagamento combinadas entre cliente e profissional;</li>
+    <li>danos materiais, morais, físicos, patrimoniais, financeiros ou de qualquer natureza decorrentes da relação entre cliente e profissional;</li>
+    <li>conduta, segurança, idoneidade, capacidade técnica, documentação, licença ou qualificação dos profissionais;</li>
+    <li>veracidade absoluta das informações fornecidas pelos usuários;</li>
+    <li>conflitos ocorridos antes, durante ou depois da contratação;</li>
+    <li>serviços combinados fora do aplicativo;</li>
+    <li>pagamentos feitos diretamente entre as partes.</li>
+  </ul>
+  <p>O cliente é responsável por avaliar o profissional antes da contratação, solicitar informações, verificar referências, combinar valores, esclarecer escopo e adotar medidas de segurança.</p>
+  <p>O profissional é responsável por cumprir o que foi combinado com o cliente e prestar o serviço com zelo, técnica, transparência e boa-fé.</p>
+
+  <h2>10. Recomendações de Segurança</h2>
+  <p>O DouConta recomenda que clientes e profissionais adotem medidas básicas de segurança, incluindo:</p>
+  <ul>
+    <li>verificar informações do perfil antes da contratação;</li>
+    <li>conversar previamente sobre escopo, preço, prazo, materiais e forma de pagamento;</li>
+    <li>registrar por escrito os principais combinados;</li>
+    <li>evitar pagamentos antecipados sem confiança;</li>
+    <li>solicitar referências quando necessário;</li>
+    <li>evitar compartilhar senhas, códigos, documentos ou dados bancários sem necessidade;</li>
+    <li>avisar alguém de confiança ao receber profissional em casa;</li>
+    <li>desconfiar de ofertas muito abaixo do preço normal;</li>
+    <li>denunciar perfis, mensagens ou condutas suspeitas pelo e-mail contato@douconta.com.br.</li>
+  </ul>
+  <p>A contratação de serviços, especialmente presenciais, envolve riscos próprios. O usuário reconhece que deve agir com prudência e bom senso.</p>
+
+  <h2>11. Ausência de Garantia de Clientes, Renda ou Resultados</h2>
+  <p>O DouConta não garante ao profissional:</p>
+  <ul>
+    <li>número mínimo de visualizações;</li>
+    <li>número mínimo de contatos;</li>
+    <li>fechamento de serviços;</li>
+    <li>renda mínima;</li>
+    <li>retorno financeiro;</li>
+    <li>posição fixa nos resultados;</li>
+    <li>exclusividade por categoria, profissão ou região;</li>
+    <li>destaque permanente.</li>
+  </ul>
+  <p>O resultado obtido pelo profissional depende de fatores como demanda, localização, qualidade do perfil, reputação, disponibilidade, preço, comunicação, concorrência e interesse dos clientes.</p>
+
+  <h2>12. Valores, Orçamentos e Pagamentos entre Cliente e Profissional</h2>
+  <p>No modelo atual, o DouConta não intermedeia pagamentos entre clientes e profissionais.</p>
+  <p>Valores, orçamentos, formas de pagamento, prazos, adiantamentos, sinais, parcelamentos, reembolsos, garantias e cancelamentos serão negociados diretamente entre cliente e profissional.</p>
+  <p>O DouConta não se responsabiliza por pagamentos feitos fora da plataforma, incluindo Pix, dinheiro, transferência bancária, cartão, boleto, link de pagamento, sinal antecipado ou qualquer outro meio.</p>
+  <p>O usuário reconhece que pagamentos diretos entre as partes ocorrem por sua conta e risco.</p>
+  <p>Caso futuramente o DouConta implemente pagamento interno, pagamento seguro, carteira, intermediação financeira ou liberação condicionada de valores, regras específicas serão publicadas em documento adicional ou atualização destes Termos.</p>
+
+  <h2>13. Planos, Mensalidade, Promoções, Gateways e Alterações de Valor</h2>
+
+  <h3>13.1. Planos disponíveis</h3>
+  <p>O DouConta poderá oferecer planos gratuitos, promocionais e pagos, com funcionalidades, limites, valores e condições informados no aplicativo.</p>
+  <p>O plano pago, quando contratado, dá direito à exibição do perfil profissional e ao acesso às funcionalidades disponíveis para o plano escolhido, conforme regras vigentes no momento da contratação.</p>
+  <p>A contratação de plano pago não garante recebimento de clientes, contatos, orçamentos aprovados, serviços fechados ou faturamento.</p>
+
+  <h3>13.2. Período gratuito ou promocional</h3>
+  <p>O DouConta poderá oferecer período gratuito, teste, promoção ou condição especial para novos profissionais, por tempo limitado ou conforme regras exibidas no aplicativo.</p>
+  <p>O DouConta poderá criar, alterar, suspender ou encerrar promoções e períodos gratuitos para novos usuários a qualquer momento.</p>
+  <p>Condições promocionais já concedidas a usuários ativos serão respeitadas durante o período informado no momento da adesão, salvo fraude, abuso, erro evidente ou violação destes Termos.</p>
+  <p>É vedada a criação de múltiplas contas pelo mesmo usuário com a finalidade de reaproveitar período gratuito, burlar limites de teste ou obter vantagens promocionais indevidas. A constatação dessa prática poderá ensejar suspensão, exclusão das contas envolvidas e cobrança dos valores correspondentes ao uso indevido.</p>
+
+  <h3>13.3. Meios de cobrança utilizados</h3>
+  <p>As cobranças do DouConta poderão variar conforme a plataforma, o sistema operacional, a loja de aplicativos, o canal de contratação e o meio de pagamento escolhido.</p>
+  <p>Na versão Android/Google Play, quando permitido pelas regras da Google Play e pela legislação aplicável, a cobrança poderá ser processada por meio do Asaas, incluindo, conforme disponibilidade, Pix, boleto, cartão de crédito, cobrança recorrente, link de pagamento ou outro meio habilitado pelo DouConta.</p>
+  <p>Caso a Google Play, por suas regras comerciais, técnicas ou políticas de pagamento, exija a utilização do sistema de faturamento próprio da Google Play para determinado tipo de assinatura, compra ou funcionalidade, poderão prevalecer as regras, meios de pagamento, cancelamento e reembolso da Google Play.</p>
+  <p>Na versão iOS/App Store, quando a contratação envolver assinatura, desbloqueio de funcionalidade, acesso premium ou compra digital dentro do aplicativo, a cobrança poderá ser realizada pelo sistema próprio da Apple/App Store, inclusive por compra interna ou assinatura renovável, conforme as regras da Apple.</p>
+  <p>O usuário compreende que App Store, Google Play, Asaas, instituições financeiras, operadoras de cartão e demais intermediadores de pagamento possuem termos, políticas, prazos, taxas, regras de aprovação, contestação, estorno e reembolso próprios.</p>
+
+  <h3>13.4. Conversão para plano pago</h3>
+  <p>O DouConta somente realizará cobrança de plano pago após o profissional ter recebido informação clara sobre valor, periodicidade, forma de cobrança, data estimada da cobrança e forma de cancelamento.</p>
+  <p>Quando houver teste gratuito com assinatura recorrente previamente aceita pelo profissional no momento da adesão, o DouConta informará, antes da cobrança:</p>
+  <ul>
+    <li>data de término do período gratuito;</li>
+    <li>valor da mensalidade;</li>
+    <li>data da primeira cobrança;</li>
+    <li>forma de cancelamento;</li>
+    <li>meio de pagamento utilizado;</li>
+    <li>plataforma responsável pela cobrança, quando aplicável.</li>
+  </ul>
+  <p>Sempre que tecnicamente possível, o DouConta enviará aviso antes do fim do período gratuito. Ainda assim, o profissional é responsável por acompanhar as informações do plano contratado, especialmente quando a assinatura for administrada pela App Store, Google Play, Asaas ou outro terceiro.</p>
+
+  <h3>13.5. Alteração de valores</h3>
+  <p>O DouConta poderá alterar valores, criar novos planos, modificar funcionalidades, lançar promoções, encerrar descontos e ajustar condições comerciais.</p>
+  <p>Para novos usuários, novos planos ou novas contratações, os valores poderão ser alterados a qualquer momento, com exibição do preço vigente no momento da contratação.</p>
+  <p>Para profissionais já assinantes, alterações de valor não serão aplicadas retroativamente e não afetarão o ciclo já pago.</p>
+  <p>Quando houver aumento ou alteração relevante do valor de uma assinatura ativa, o DouConta comunicará o profissional com antecedência razoável antes da cobrança do novo valor, informando o novo preço, a data de início e a forma de cancelamento, salvo quando a alteração for administrada diretamente pela App Store, Google Play, Asaas ou outro terceiro, hipótese em que também poderão ser aplicadas as regras e notificações da respectiva plataforma.</p>
+  <p>Caso o profissional não concorde com o novo valor, poderá cancelar a assinatura antes da entrada em vigor da alteração, sem multa de fidelidade, salvo condições específicas legalmente permitidas e previamente contratadas.</p>
+
+  <h3>13.6. Erros de preço</h3>
+  <p>Em caso de erro evidente de preço, falha técnica, bug, inconsistência de integração com gateway ou informação manifestamente incorreta, o DouConta poderá corrigir a informação, cancelar a contratação afetada e, se houver pagamento, providenciar o estorno conforme o meio utilizado e as regras da plataforma de pagamento responsável.</p>
+
+  <h2>14. Cobrança, Cancelamento, Reembolso e Estorno</h2>
+
+  <h3>14.1. Forma de cobrança</h3>
+  <p>A cobrança poderá ser realizada por App Store, Google Play, Asaas, cartão, Pix, boleto, link de pagamento, cobrança recorrente, assinatura administrada por loja de aplicativos, assinatura administrada por gateway próprio ou outros meios disponibilizados pelo DouConta.</p>
+  <p>O usuário deverá conferir, antes de contratar, o valor, a periodicidade, a plataforma responsável pela cobrança, a forma de pagamento e as regras de cancelamento.</p>
+
+  <h3>14.2. Cancelamento de assinatura pelo Asaas</h3>
+  <p>Quando a assinatura for processada por meio do Asaas ou por gateway próprio do DouConta, o profissional poderá solicitar cancelamento diretamente pelo aplicativo, na área de configurações da conta ou perfil profissional, ou pelo e-mail contato@douconta.com.br.</p>
+  <p>O cancelamento solicitado após o início de um ciclo pago, em regra, impedirá cobranças futuras, mas não gerará reembolso proporcional do ciclo em andamento, salvo direito de arrependimento, cobrança indevida, duplicidade, falha técnica grave atribuível ao DouConta ou hipótese prevista em lei.</p>
+
+  <h3>14.3. Cancelamento de assinatura pela App Store/Apple</h3>
+  <p>Quando a assinatura for contratada por meio do sistema da Apple/App Store, o cancelamento deverá ser feito pelo próprio usuário nos ajustes da conta Apple, assinaturas da App Store ou outro fluxo oficial disponibilizado pela Apple.</p>
+  <p>Nessa hipótese, o DouConta poderá não ter controle direto sobre cancelamento imediato, renovação, cobrança, aprovação de pagamento, estorno, reembolso, contestação ou prazo de devolução, que poderão seguir as regras e procedimentos da Apple.</p>
+
+  <h3>14.4. Cancelamento de assinatura pela Google Play</h3>
+  <p>Caso a assinatura seja contratada por meio do sistema de faturamento da Google Play, o cancelamento deverá ser feito pelo próprio usuário na conta Google Play, área de pagamentos e assinaturas ou outro fluxo oficial disponibilizado pela Google.</p>
+  <p>Nessa hipótese, o DouConta poderá não ter controle direto sobre cancelamento imediato, renovação, cobrança, aprovação de pagamento, estorno, reembolso, contestação ou prazo de devolução, que poderão seguir as regras e procedimentos da Google Play.</p>
+
+  <h3>14.5. Cancelamento quando houver contratação externa</h3>
+  <p>Caso o usuário contrate o plano por site, link externo, checkout do Asaas, Pix, boleto, cartão ou outro canal fora das lojas de aplicativos, o cancelamento deverá seguir o procedimento informado no momento da contratação, podendo ser solicitado pelo e-mail contato@douconta.com.br.</p>
+  <p>O usuário deve guardar comprovantes de pagamento, recibos, e-mails de confirmação e demais registros da contratação.</p>
+
+  <h3>14.6. Direito de arrependimento</h3>
+  <p>Quando aplicável, o profissional pessoa física que contratar plano pago como consumidor poderá exercer o direito de arrependimento no prazo de sete dias corridos, contados da contratação ou da primeira cobrança efetiva, conforme a legislação aplicável.</p>
+  <p>Para exercer o arrependimento em cobrança processada diretamente pelo DouConta ou pelo Asaas, o usuário deverá solicitar o cancelamento pelo aplicativo, quando disponível, ou pelo e-mail contato@douconta.com.br.</p>
+  <p>Quando a contratação ocorrer por App Store ou Google Play, o pedido de cancelamento ou reembolso também poderá depender dos fluxos, prazos e critérios da respectiva loja de aplicativos.</p>
+
+  <h3>14.7. Reembolso</h3>
+  <p>Dentro do prazo legal de arrependimento, quando aplicável, o usuário terá direito ao reembolso integral dos valores pagos, observadas as regras técnicas da plataforma responsável pela cobrança.</p>
+  <p>Após o prazo de arrependimento, o cancelamento produzirá efeitos para o ciclo seguinte, sem reembolso proporcional do período já pago, salvo:</p>
+  <ul>
+    <li>falha técnica grave atribuível ao DouConta que impeça o uso relevante da plataforma;</li>
+    <li>cobrança indevida comprovada;</li>
+    <li>duplicidade de pagamento comprovada;</li>
+    <li>descumprimento contratual comprovado pelo DouConta;</li>
+    <li>hipótese prevista em lei;</li>
+    <li>regra mais favorável exigida por App Store, Google Play, Asaas ou outro gateway de pagamento.</li>
+  </ul>
+  <p>O prazo e a forma de reembolso poderão variar conforme o meio de pagamento utilizado.</p>
+
+  <h3>14.8. Inadimplência</h3>
+  <p>Em caso de não pagamento, falha de cobrança, cartão recusado, boleto vencido, Pix não identificado, contestação, chargeback ou inadimplência, o DouConta poderá suspender, limitar ou ocultar o perfil profissional até a regularização.</p>
+  <p>A suspensão por inadimplência não elimina débitos vencidos, quando existentes, nem impede o DouConta de adotar medidas de cobrança permitidas por lei.</p>
+
+  <h2>15. Serviços Regulados, Restritos ou Proibidos</h2>
+  <p>Alguns serviços dependem de habilitação, licença, registro profissional, autorização específica, seguro, certificação ou cumprimento de normas técnicas.</p>
+  <p>O profissional que oferecer serviço regulado declara ser o único responsável por possuir e manter toda documentação, registro, autorização, licença e habilitação necessária.</p>
+  <p>A presença de um profissional no DouConta não significa certificação, validação, autorização estatal, comprovação documental ou garantia de habilitação técnica, salvo quando houver selo ou informação expressa nesse sentido.</p>
+  <p>O DouConta poderá restringir, recusar ou remover categorias, anúncios ou perfis relacionados a serviços de maior risco.</p>
+  <p>É proibido utilizar o DouConta para oferecer, solicitar, intermediar ou divulgar:</p>
+  <ul>
+    <li>atividades ilícitas;</li>
+    <li>golpes, fraudes, pirâmides financeiras ou promessas enganosas de renda;</li>
+    <li>venda de armas, munições, explosivos ou itens controlados;</li>
+    <li>drogas ilícitas, substâncias proibidas ou medicamentos sujeitos a controle sem autorização;</li>
+    <li>serviços sexuais, exploração sexual, conteúdo adulto ou acompanhante;</li>
+    <li>procedimentos médicos, estéticos invasivos ou de saúde sem habilitação legal;</li>
+    <li>serviços jurídicos privativos de advogado sem inscrição regular na OAB;</li>
+    <li>serviços de engenharia, arquitetura ou obras técnicas sem habilitação exigida, quando aplicável;</li>
+    <li>transporte irregular de passageiros, cargas ou valores;</li>
+    <li>serviços que envolvam dados pessoais sensíveis, vigilância, monitoramento ou investigação privada sem base legal;</li>
+    <li>qualquer serviço que viole direitos de terceiros, normas legais, regulatórias ou a segurança dos usuários.</li>
+  </ul>
+  <p>O DouConta poderá atualizar a lista de serviços proibidos ou restritos a qualquer momento.</p>
+
+  <h2>16. Uso Permitido e Condutas Proibidas</h2>
+  <p>O usuário compromete-se a utilizar o DouConta apenas para fins lícitos, legítimos e compatíveis com a finalidade da plataforma.</p>
+  <p>É proibido:</p>
+  <ul>
+    <li>criar cadastro falso;</li>
+    <li>utilizar dados de terceiros sem autorização;</li>
+    <li>publicar conteúdo ofensivo, discriminatório, enganoso, fraudulento, ilegal ou abusivo;</li>
+    <li>praticar golpe, fraude, assédio, ameaça, extorsão ou abuso;</li>
+    <li>tentar manipular busca, destaque ou funcionalidades da plataforma;</li>
+    <li>utilizar robôs, automações, scraping, coleta massiva ou extração indevida de dados;</li>
+    <li>violar direitos de propriedade intelectual do DouConta ou de terceiros;</li>
+    <li>enviar spam ou mensagens abusivas;</li>
+    <li>tentar acessar áreas restritas, sistemas, servidores ou dados sem autorização;</li>
+    <li>usar o app para finalidade diferente da conexão entre clientes e profissionais;</li>
+    <li>burlar regras de cobrança, planos, promoções ou limites técnicos;</li>
+    <li>criar múltiplas contas para reaproveitar período gratuito ou obter vantagens promocionais indevidas;</li>
+    <li>cadastrar profissão, categoria ou serviço que o usuário não presta, não exerce ou não está apto a oferecer, inclusive quando a profissão desejada ainda não estiver disponível no aplicativo, com a finalidade de obter exposição indevida ou oferecer serviço diverso daquele informado no cadastro.</li>
+  </ul>
+  <p>O descumprimento poderá resultar em remoção de conteúdo, suspensão, limitação ou exclusão da conta, sem prejuízo de medidas legais cabíveis.</p>
+
+  <h2>17. Denúncias e Moderação</h2>
+  <p>O usuário poderá denunciar perfis, condutas suspeitas, informações falsas, golpes, abuso ou violação destes Termos pelo canal contato@douconta.com.br.</p>
+  <p>As denúncias serão analisadas em prazo razoável, conforme gravidade, disponibilidade de informações e capacidade operacional da plataforma.</p>
+  <p>O DouConta poderá adotar medidas como advertência, solicitação de correção, remoção de conteúdo, limitação de funcionalidades, suspensão, bloqueio ou exclusão de conta.</p>
+  <p>O DouConta não tem obrigação automática de tomar medida específica em toda denúncia, mas poderá agir preventivamente quando identificar risco aos usuários, fraude, violação de Termos ou exigência legal.</p>
+  <p>Conteúdos que envolvam nudez ou cenas íntimas de caráter privado divulgadas sem autorização poderão ser removidos mediante notificação adequada do ofendido ou representante legal, conforme legislação aplicável.</p>
+  <p>Demais conteúdos potencialmente ofensivos poderão depender de ordem judicial específica, sem prejuízo de remoção voluntária pelo DouConta quando houver violação clara destes Termos ou risco relevante.</p>
+
+  <h2>18. Conteúdo Publicado pelos Usuários</h2>
+  <p>O usuário é o único responsável por textos, imagens, fotos, descrições, portfólios, preços, links, informações e materiais publicados em seu perfil.</p>
+  <p>Ao publicar conteúdo no DouConta, o usuário declara possuir todos os direitos ou autorizações necessários, incluindo direito de imagem de pessoas eventualmente retratadas.</p>
+  <p>O usuário concede ao DouConta licença não exclusiva, gratuita e limitada para exibir, armazenar, reproduzir e utilizar o conteúdo dentro da plataforma, em resultados de busca, listagens, páginas de perfil e funcionalidades necessárias ao funcionamento do aplicativo.</p>
+  <p>A licença permanecerá válida enquanto o conteúdo estiver publicado e pelo prazo adicional necessário para defesa de direitos, cumprimento de obrigações legais e manutenção de backups técnicos.</p>
+  <p>O uso de conteúdo do usuário em campanhas publicitárias externas, anúncios, vídeos, redes sociais ou materiais promocionais fora do app dependerá de autorização específica, salvo uso meramente técnico, institucional ou de demonstração sem exposição indevida de dados pessoais.</p>
+  <p>O DouConta poderá remover conteúdos inadequados, ofensivos, ilegais, enganosos, abusivos ou incompatíveis com a proposta do aplicativo.</p>
+
+  <h2>19. Propriedade Intelectual do DouConta</h2>
+  <p>O nome DouConta, marca, logotipo, identidade visual, telas, layout, textos, funcionalidades, fluxos, banco de dados, código-fonte, elementos gráficos e demais componentes da plataforma pertencem ao DouConta ou a seus licenciadores.</p>
+  <p>O usuário não poderá copiar, reproduzir, modificar, distribuir, vender, explorar, desmontar, realizar engenharia reversa ou utilizar indevidamente qualquer elemento da plataforma sem autorização prévia e expressa.</p>
+
+  <h2>20. Disponibilidade e Funcionamento do Aplicativo</h2>
+  <p>O DouConta buscará manter o aplicativo disponível, seguro e funcional, mas não garante disponibilidade ininterrupta, ausência de erros, falhas, bugs, instabilidades, interrupções, ataques, manutenções ou compatibilidade com todos os dispositivos.</p>
+  <p>O aplicativo poderá passar por atualizações, manutenções, correções, alterações, suspensões temporárias ou mudanças de funcionalidade.</p>
+  <p>O DouConta não será responsável por prejuízos decorrentes de indisponibilidade temporária, falhas de internet, instabilidade de terceiros, problemas no dispositivo do usuário, lojas de aplicativos, gateways de pagamento ou eventos fora de seu controle razoável, respeitados os direitos legais do consumidor.</p>
+
+  <h2>21. Alterações do Aplicativo e dos Termos</h2>
+  <p>O DouConta poderá alterar, incluir, remover ou modificar funcionalidades, categorias, planos, preços, critérios de exibição, recursos, regras e políticas da plataforma.</p>
+  <p>Mudanças relevantes nestes Termos serão comunicadas por meio do aplicativo, e-mail, notificação, site ou outro canal disponível, com antecedência razoável quando afetarem direitos ou obrigações do usuário.</p>
+  <p>O uso continuado da plataforma após a entrada em vigor de alterações indicará ciência e concordância com a nova versão.</p>
+  <p>Caso o usuário não concorde com a nova versão, deverá interromper o uso da plataforma e poderá solicitar cancelamento da conta.</p>
+
+  <h2>22. Limitação de Responsabilidade</h2>
+  <p>Na máxima extensão permitida pela legislação aplicável e respeitados os direitos do consumidor, o DouConta não será responsável por:</p>
+  <ul>
+    <li>danos indiretos;</li>
+    <li>lucros cessantes;</li>
+    <li>perda de oportunidade;</li>
+    <li>perda de receita;</li>
+    <li>danos decorrentes de serviços contratados diretamente entre cliente e profissional;</li>
+    <li>condutas de usuários ou terceiros;</li>
+    <li>negociações realizadas fora do aplicativo;</li>
+    <li>pagamentos feitos fora da plataforma;</li>
+    <li>informações fornecidas por usuários;</li>
+    <li>indisponibilidade temporária causada por fatores externos.</li>
+  </ul>
+  <p>Quando comprovadamente existente, a responsabilidade do DouConta ficará limitada aos danos diretos efetivamente comprovados e causados exclusivamente por falha atribuível ao DouConta.</p>
+  <p>Nada nestes Termos exclui direitos que não possam ser limitados pela legislação aplicável.</p>
+
+  <h2>23. Suspensão ou Exclusão de Conta</h2>
+  <p>O DouConta poderá suspender, limitar ou excluir contas em casos de:</p>
+  <ul>
+    <li>violação destes Termos;</li>
+    <li>suspeita de fraude;</li>
+    <li>uso indevido da plataforma;</li>
+    <li>denúncia grave fundamentada;</li>
+    <li>informações falsas;</li>
+    <li>risco à segurança de usuários;</li>
+    <li>inadimplência do plano pago após aviso;</li>
+    <li>ordem judicial ou requisição de autoridade competente;</li>
+    <li>inatividade prolongada, quando aplicável;</li>
+    <li>conduta incompatível com a proposta do aplicativo;</li>
+    <li>cadastro de profissão, categoria ou serviço incompatível com a atividade realmente prestada pelo profissional, especialmente quando tal conduta puder prejudicar a experiência dos usuários, comprometer a confiabilidade da plataforma ou induzir clientes ao erro.</li>
+  </ul>
+  <p>Sempre que possível e salvo em casos graves, urgentes, fraudulentos ou determinados por autoridade, o DouConta poderá comunicar o usuário e permitir regularização ou manifestação antes de suspensão definitiva.</p>
+  <p>A exclusão da conta não implicará eliminação imediata de todos os dados quando houver necessidade de retenção por obrigação legal, prevenção a fraudes, defesa de direitos, segurança ou cumprimento regulatório.</p>
+
+  <h2>24. Comunicações com o Usuário</h2>
+  <p>O usuário concorda em receber comunicações operacionais e essenciais relacionadas ao funcionamento da plataforma, incluindo confirmação de cadastro, segurança, suporte, alterações de Termos, cobrança, plano pago, avisos técnicos e obrigações legais.</p>
+  <p>Comunicações promocionais, novidades, campanhas, pesquisas e marketing dependerão de autorização específica do usuário, quando exigido, e poderão ser canceladas a qualquer momento.</p>
+  <p>O profissional, ao informar seus canais de contato, concorda que clientes interessados possam contatá-lo por esses meios.</p>
+
+  <h2>25. Lojas de Aplicativos e Terceiros</h2>
+  <p>O DouConta poderá ser disponibilizado por lojas de aplicativos, como App Store e Google Play, e poderá utilizar serviços de terceiros para hospedagem, analytics, comunicação, pagamento e suporte.</p>
+  <p>O uso desses serviços poderá estar sujeito também aos termos e políticas dos respectivos terceiros.</p>
+  <p>O DouConta não controla práticas, políticas, instabilidades, cobranças, reembolsos ou decisões de plataformas de terceiros, salvo nos limites em que a lei atribuir responsabilidade ao DouConta.</p>
+
+  <h2>26. Proteção de Dados Pessoais</h2>
+  <p>O tratamento de dados pessoais pelo DouConta é regido pela Política de Privacidade, disponível em documento próprio e integrante das regras de uso da plataforma.</p>
+  <p>Ao utilizar o DouConta, o usuário declara estar ciente de que seus dados poderão ser coletados, utilizados, armazenados, compartilhados e protegidos conforme a Política de Privacidade vigente.</p>
+
+  <h2>27. Lei Aplicável e Solução de Conflitos</h2>
+  <p>Estes Termos são regidos pelas leis da República Federativa do Brasil.</p>
+  <p>Eventuais conflitos deverão ser preferencialmente resolvidos de forma amigável pelo canal contato@douconta.com.br.</p>
+  <p>Para usuários consumidores pessoa física, fica preservado o direito de propor demanda no foro de seu domicílio, conforme legislação de defesa do consumidor.</p>
+  <p>Para usuários pessoa jurídica que utilizem a plataforma no exercício de atividade empresarial regular, fica eleito o foro da Comarca de Florianópolis/SC, com renúncia a qualquer outro, por mais privilegiado que seja, ressalvada eventual atualização mediante nova versão destes Termos.</p>
+
+  <h2>28. Disposições Finais</h2>
+  <p>Se qualquer cláusula destes Termos for considerada inválida ou inexequível, as demais permanecerão válidas.</p>
+  <p>A tolerância do DouConta quanto a eventual descumprimento não constituirá renúncia, novação ou alteração contratual.</p>
+  <p>Estes Termos representam o acordo integral entre o usuário e o DouConta quanto ao uso da plataforma.</p>
+  <p>Este documento deverá ser atualizado caso o DouConta altere substancialmente seu modelo de cobrança, implemente chat interno, sistema de avaliações, pagamento intermediado entre cliente e profissional, verificação documental, CNPJ, expansão internacional ou novas categorias reguladas.</p>
+  <p style="margin-top: 20px;"><strong>Responsável legal:</strong> Christian de Oliveira de Lima</p>
+
+  <div class="fim">— Fim dos Termos de Uso —</div>
+</article>
+
+<!-- POLÍTICA DE PRIVACIDADE -->
+<article class="documento" id="privacidade">
+  <h1 class="doc-titulo">Política de Privacidade</h1>
+  <div class="doc-meta">
+    <strong>Versão:</strong> 1.2 &nbsp;·&nbsp; <strong>Última atualização:</strong> 03/05/2026<br>
+    <strong>Aplicativo:</strong> DouConta &nbsp;·&nbsp; <strong>Site:</strong> www.douconta.com.br<br>
+    <strong>Contato oficial:</strong> contato@douconta.com.br<br>
+    <strong>Responsável legal:</strong> Christian de Oliveira de Lima
+  </div>
+
+  <h2>1. Objetivo</h2>
+  <p>Esta Política de Privacidade explica como o DouConta coleta, utiliza, armazena, compartilha e protege dados pessoais dos usuários, em conformidade com a legislação brasileira aplicável, especialmente a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD) e o Marco Civil da Internet (Lei nº 12.965/2014).</p>
+  <p>Ao utilizar o aplicativo, o usuário declara estar ciente desta Política.</p>
+  <p>O DouConta é responsável pelo correto funcionamento da plataforma. Não se responsabiliza, porém, pela qualidade, execução, resultado ou eventuais danos causados pelos serviços prestados pelos Profissionais aos Clientes, pois a relação de prestação de serviço é celebrada diretamente entre eles, sendo o DouConta mero intermediador tecnológico.</p>
+
+  <h2>2. Controlador, Encarregado e Canal de Privacidade</h2>
+  <p><strong>Controlador dos dados:</strong> Christian de Oliveira de Lima, atuando sob a marca DouConta.</p>
+  <p>Como medida de segurança e minimização da exposição de dados pessoais, demais dados do controlador, como CPF, endereço e documentos pessoais, não são exibidos publicamente neste documento, mas são mantidos em registro interno e poderão ser fornecidos quando exigidos por lei, autoridade competente, ordem judicial, loja de aplicativos, meio de pagamento ou solicitação legítima.</p>
+  <p><strong>Encarregado pelo Tratamento de Dados Pessoais (DPO),</strong> nos termos do art. 41 da LGPD: Christian de Oliveira de Lima — E-mail: contato@douconta.com.br</p>
+  <p>O Encarregado é o canal de comunicação entre o DouConta, os titulares de dados e a Autoridade Nacional de Proteção de Dados (ANPD).</p>
+  <p>Após a formalização empresarial do DouConta por CNPJ, esta Política poderá ser atualizada com a identificação do controlador pessoa jurídica e, quando aplicável, alteração da pessoa designada como Encarregada.</p>
+
+  <h2>3. Dados que Podemos Coletar</h2>
+
+  <h3>3.1. Dados de cadastro</h3>
+  <p>Nome, e-mail, telefone, WhatsApp, CPF, data de nascimento, cidade, estado, senha criptografada, tipo de perfil e informações necessárias ao cadastro.</p>
+
+  <h3>3.2. Dados de perfil profissional</h3>
+  <p>Foto, profissão, categoria, descrição dos serviços, região de atendimento, portfólio, imagens, links, redes sociais, telefone/WhatsApp profissional, preços indicativos e demais informações fornecidas voluntariamente.</p>
+
+  <h3>3.3. Dados de uso</h3>
+  <p>Data e horário de acesso, telas acessadas, cliques, categorias visualizadas, perfis acessados, botões acionados, preferências, interações com funcionalidades e registros de navegação dentro do app.</p>
+
+  <h3>3.4. Dados técnicos</h3>
+  <p>Endereço IP, identificadores do dispositivo, sistema operacional, modelo do aparelho, versão do aplicativo, idioma, dados de conexão, registros de acesso e informações técnicas semelhantes.</p>
+
+  <h3>3.5. Dados de pagamento</h3>
+  <p>Quando houver plano pago, poderemos tratar plano contratado, status de pagamento, histórico de cobrança, data de vencimento, identificadores de transação, recibos e informações necessárias à gestão da assinatura.</p>
+  <p>Dados completos de cartão ou informações sensíveis de pagamento serão tratados diretamente por lojas de aplicativos ou gateways de pagamento, conforme suas próprias políticas. O DouConta não armazena dados completos de cartão.</p>
+
+  <h3>3.6. Comunicações</h3>
+  <p>Informações enviadas pelo usuário por e-mail, suporte, formulário, denúncia, atendimento, WhatsApp oficial ou outros canais de contato.</p>
+
+  <h2>4. Dados que o DouConta Não Solicita</h2>
+  <p>O DouConta não solicita por WhatsApp, e-mail ou mensagem:</p>
+  <ul>
+    <li>senhas;</li>
+    <li>códigos de autenticação;</li>
+    <li>tokens;</li>
+    <li>senhas bancárias;</li>
+    <li>dados completos de cartão de crédito;</li>
+    <li>fotos íntimas;</li>
+    <li>dados sensíveis sem finalidade específica e justificável.</li>
+  </ul>
+  <p>Caso o usuário receba solicitação suspeita em nome do DouConta, deverá denunciar pelo e-mail contato@douconta.com.br.</p>
+
+  <h2>5. Finalidades do Tratamento</h2>
+  <p>O DouConta utiliza dados pessoais para:</p>
+  <ul>
+    <li>criar e gerenciar contas;</li>
+    <li>permitir o funcionamento do aplicativo;</li>
+    <li>exibir perfis profissionais aos clientes;</li>
+    <li>permitir contato direto entre cliente e profissional;</li>
+    <li>enviar comunicações essenciais;</li>
+    <li>prestar suporte;</li>
+    <li>responder solicitações;</li>
+    <li>prevenir fraudes, abusos e uso indevido;</li>
+    <li>melhorar a experiência do usuário;</li>
+    <li>analisar métricas de uso;</li>
+    <li>processar cobranças e assinaturas, quando aplicável;</li>
+    <li>cumprir obrigações legais e regulatórias;</li>
+    <li>proteger direitos do DouConta, dos usuários e de terceiros;</li>
+    <li>investigar denúncias e incidentes;</li>
+    <li>enviar comunicações promocionais, quando houver autorização.</li>
+  </ul>
+
+  <h2>6. Bases Legais</h2>
+  <p>O tratamento de dados poderá ocorrer com base em:</p>
+  <ul>
+    <li>execução de contrato ou procedimentos preliminares (art. 7º, V da LGPD);</li>
+    <li>cumprimento de obrigação legal ou regulatória (art. 7º, II da LGPD);</li>
+    <li>legítimo interesse, para segurança, prevenção a fraudes, melhoria da plataforma e proteção de direitos (art. 7º, IX da LGPD);</li>
+    <li>consentimento, quando necessário para finalidades específicas (art. 7º, I da LGPD);</li>
+    <li>exercício regular de direitos em processo judicial, administrativo ou arbitral (art. 7º, VI da LGPD);</li>
+    <li>proteção do crédito, quando aplicável a inadimplência de plano pago (art. 7º, X da LGPD).</li>
+  </ul>
+  <p>Quando o tratamento depender de consentimento, o usuário poderá revogá-lo, observadas as consequências e hipóteses legais de retenção.</p>
+
+  <h2>7. Dados Públicos no Perfil Profissional</h2>
+  <p>O profissional compreende que informações inseridas em seu perfil poderão ficar visíveis aos clientes, incluindo nome, fotos, profissão, descrição, cidade ou região de atendimento, portfólio, telefone/WhatsApp e links.</p>
+  <p>O profissional não deve publicar dados que não deseje tornar visíveis.</p>
+  <p>Ao publicar essas informações, o profissional autoriza sua exibição dentro do aplicativo.</p>
+
+  <h2>8. Compartilhamento de Dados</h2>
+  <p>O DouConta poderá compartilhar dados pessoais, quando necessário, com:</p>
+  <ul>
+    <li>provedores de hospedagem, infraestrutura e banco de dados;</li>
+    <li>ferramentas de análise e métricas;</li>
+    <li>serviços de comunicação, e-mail, SMS, push notification ou WhatsApp Business;</li>
+    <li>lojas de aplicativos;</li>
+    <li>gateways e processadores de pagamento;</li>
+    <li>prestadores de suporte técnico;</li>
+    <li>assessores jurídicos, contábeis ou técnicos;</li>
+    <li>autoridades públicas, mediante obrigação legal, ordem judicial ou requisição válida;</li>
+    <li>terceiros envolvidos em prevenção a fraude, segurança ou defesa de direitos.</li>
+  </ul>
+  <p>O DouConta não vende dados pessoais dos usuários.</p>
+
+  <h2>9. Comunicações</h2>
+  <p>O usuário poderá receber comunicações essenciais relacionadas à conta, segurança, suporte, alterações de Termos, cobranças, assinatura, avisos técnicos e obrigações legais.</p>
+  <p>Comunicações promocionais dependerão de autorização específica quando exigido e poderão ser desativadas pelo usuário.</p>
+  <p>O profissional autoriza que clientes interessados entrem em contato pelos canais informados em seu perfil.</p>
+  <p>O DouConta poderá entrar em contato com os usuários apenas através do e-mail contato@douconta.com.br.</p>
+
+  <h2>10. Armazenamento e Retenção</h2>
+  <p>Os dados pessoais serão armazenados pelo tempo necessário para cumprir as finalidades desta Política.</p>
+  <p>Após encerramento da conta, determinados dados poderão ser mantidos para cumprimento de obrigação legal, prevenção a fraudes, exercício regular de direitos, segurança, auditoria ou cumprimento regulatório.</p>
+  <p>Como referência, o DouConta poderá manter:</p>
+  <ul>
+    <li><strong>Registros de acesso a aplicações de internet (logs):</strong> pelo prazo mínimo de 6 (seis) meses, conforme art. 15 da Lei nº 12.965/2014 (Marco Civil da Internet), podendo ser mantidos por período adicional para defesa de direitos, prevenção a fraudes ou cumprimento legal;</li>
+    <li><strong>Dados cadastrais e de cobrança:</strong> pelo prazo necessário ao cumprimento de obrigações legais, fiscais, regulatórias e à defesa de direitos, observado o prazo prescricional aplicável a relações de consumo;</li>
+    <li><strong>Comunicações de suporte:</strong> pelo tempo necessário ao atendimento, auditoria e prevenção de conflitos;</li>
+    <li><strong>Dados relacionados a denúncias:</strong> enquanto necessário para análise, segurança e defesa de direitos.</li>
+  </ul>
+  <p>Após o término dos prazos necessários, os dados serão eliminados ou anonimizados, quando tecnicamente possível.</p>
+
+  <h2>11. Segurança dos Dados</h2>
+  <p>O DouConta adota medidas técnicas e administrativas razoáveis para proteger dados pessoais, incluindo:</p>
+  <ul>
+    <li>criptografia de senhas;</li>
+    <li>conexões seguras;</li>
+    <li>controle de acesso;</li>
+    <li>restrição de permissões;</li>
+    <li>backups;</li>
+    <li>monitoramento de logs;</li>
+    <li>uso de provedores reconhecidos;</li>
+    <li>boas práticas de segurança.</li>
+  </ul>
+  <p>Apesar dos esforços, nenhum sistema digital é totalmente imune a falhas, ataques ou incidentes. O usuário também deve proteger suas credenciais, dispositivos e dados de acesso.</p>
+
+  <h2>12. Direitos do Titular</h2>
+  <p>O titular dos dados poderá solicitar, nos termos do art. 18 da LGPD:</p>
+  <ul>
+    <li>confirmação da existência de tratamento;</li>
+    <li>acesso aos dados;</li>
+    <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+    <li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade;</li>
+    <li>portabilidade, quando aplicável;</li>
+    <li>informação sobre compartilhamento;</li>
+    <li>revogação do consentimento;</li>
+    <li>eliminação de dados tratados com base em consentimento, observadas hipóteses legais;</li>
+    <li>oposição a tratamento irregular;</li>
+    <li>revisão de decisões automatizadas, quando aplicável.</li>
+  </ul>
+
+  <h2>13. Como Exercer Direitos</h2>
+  <p>Solicitações relacionadas a dados pessoais deverão ser enviadas para: <strong>contato@douconta.com.br</strong></p>
+  <p>O DouConta poderá solicitar informações adicionais para confirmar a identidade do titular antes de atender ao pedido.</p>
+  <p>As solicitações serão respondidas em prazo razoável, conforme legislação aplicável e complexidade do pedido.</p>
+  <p>Caso o titular entenda que sua solicitação não foi adequadamente atendida, poderá apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD), por meio do site www.gov.br/anpd.</p>
+
+  <h2>14. Crianças e Adolescentes</h2>
+  <p>O DouConta não é destinado a menores de dezoito anos e não coleta intencionalmente dados de crianças ou adolescentes.</p>
+  <p>Caso seja identificado cadastro de menor de idade, a conta poderá ser removida e os dados eliminados, salvo obrigação legal de retenção.</p>
+  <p>Profissionais não devem publicar imagens identificáveis de crianças ou adolescentes em portfólios sem autorização adequada dos responsáveis legais, nos termos do art. 14 da LGPD. O profissional é o único responsável por qualquer publicação dessa natureza.</p>
+
+  <h2>15. Incidentes de Segurança</h2>
+  <p>Em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, o DouConta adotará medidas razoáveis para apurar, conter e remediar o incidente.</p>
+  <p>Quando exigido pela legislação, o DouConta comunicará a ANPD e os titulares afetados em prazo razoável, informando a natureza do incidente, dados envolvidos, riscos e medidas adotadas.</p>
+
+  <h2>16. Transferência Internacional de Dados</h2>
+  <p>Alguns provedores de tecnologia, hospedagem, analytics, comunicação ou pagamento utilizados pelo DouConta poderão armazenar ou processar dados fora do Brasil, principalmente em países onde se localizam serviços de nuvem reconhecidos no mercado.</p>
+  <p>Quando isso ocorrer, o DouConta buscará utilizar fornecedores que adotem medidas de proteção compatíveis com a legislação aplicável, conforme arts. 33 a 36 da LGPD.</p>
+
+  <h2>17. Cookies e Tecnologias Semelhantes</h2>
+  <p>Caso o DouConta utilize site, landing page, painel web ou tecnologias semelhantes, poderão ser usados cookies e identificadores para:</p>
+  <ul>
+    <li>lembrar preferências;</li>
+    <li>medir acessos;</li>
+    <li>melhorar desempenho;</li>
+    <li>analisar comportamento de navegação;</li>
+    <li>prevenir fraudes;</li>
+    <li>aprimorar funcionalidades.</li>
+  </ul>
+  <p>Quando exigido, o usuário poderá gerenciar preferências de cookies por meio de banner ou configurações próprias.</p>
+
+  <h2>18. Links e Plataformas de Terceiros</h2>
+  <p>O aplicativo pode conter links, botões ou integrações com WhatsApp, Instagram, lojas de aplicativos, gateways de pagamento, redes sociais e outros terceiros.</p>
+  <p>O DouConta não controla as práticas de privacidade dessas plataformas. Ao acessar ambiente externo, o usuário estará sujeito aos termos e políticas do respectivo terceiro.</p>
+
+  <h2>19. Alterações desta Política</h2>
+  <p>O DouConta poderá atualizar esta Política para refletir mudanças legais, técnicas, comerciais ou operacionais.</p>
+  <p>Alterações relevantes serão comunicadas por meio do aplicativo, e-mail, site ou outro canal disponível.</p>
+  <p>A continuidade do uso após atualização indicará ciência da nova versão.</p>
+
+  <h2>20. Contato</h2>
+  <p><strong>Encarregado de Dados (DPO):</strong> Christian de Oliveira de Lima</p>
+  <p><strong>E-mail:</strong> contato@douconta.com.br</p>
+
+  <div class="fim">— Fim da Política de Privacidade —</div>
+</article>
+
+<footer class="rodape">
+  © 2026 DouConta · Documento somente leitura
+</footer>
+
+<button class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo">↑</button>
+
+<script>
+  // Navegação entre documentos
+  const botoes = document.querySelectorAll('.nav-btn');
+  const documentos = document.querySelectorAll('.documento');
+
+  botoes.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const alvo = btn.dataset.doc;
+      botoes.forEach(b => b.classList.remove('ativo'));
+      documentos.forEach(d => d.classList.remove('ativo'));
+      btn.classList.add('ativo');
+      document.getElementById(alvo).classList.add('ativo');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  // Botão voltar ao topo
+  const voltarTopo = document.getElementById('voltarTopo');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      voltarTopo.classList.add('visivel');
+    } else {
+      voltarTopo.classList.remove('visivel');
+    }
+  });
+  voltarTopo.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
